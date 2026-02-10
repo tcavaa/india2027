@@ -1,0 +1,50 @@
+@font-face {
+  font-family: 'LS Knight';
+  src: url('/fonts/LS_Knight-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'MCh Neobau';
+  src: url('/fonts/MChNeobau-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --font-display: 'LS Knight', 'MCh Neobau', 'Noto Sans Georgian', 'Segoe UI', sans-serif;
+  --font-body: 'MCh Neobau', 'Noto Sans Georgian', 'Segoe UI', sans-serif;
+  font-family:
+    'MCh Neobau',
+    'Noto Sans Georgian',
+    'Segoe UI',
+    sans-serif;
+  line-height: 1.45;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #130a2a;
+  font-family: var(--font-body);
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
