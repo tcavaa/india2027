@@ -156,6 +156,7 @@ function App() {
           <header className="top-bar">
             <h1>ინდოეთი 2027: გოას დედას შევეცით</h1>
             <SoundToggle
+            
               soundEnabled={soundEnabled}
               onToggle={handleToggleSound}
               onHover={() => playOneShot(SOUND_PATHS.hover, 0.25)}
